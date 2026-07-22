@@ -20,6 +20,8 @@ A simple command-line Number Guessing Game built using Python.
 ```bash
 python guessing_game.py
 ```
+##Screenshot
+<img width="1657" height="830" alt="image" src="https://github.com/user-attachments/assets/9532636c-6dae-4975-a9d6-887fcfb7648a" />
 
 ## Author
 
